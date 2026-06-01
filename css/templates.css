@@ -1,4 +1,4 @@
-/* CraftDoc v2 â€” Document Rendering Styles
+/* EffortlessDoc v2 â€?Document Rendering Styles
    Each .doc-* class is applied to the output card based on the chosen template.
    We keep ~10 styles that cover the 30 templates by family. */
 
@@ -200,7 +200,7 @@
 }
 
 /* ---------- Hidden printable container (used by exporter.js) ---------- */
-#__craftdoc_print__ {
+#__EffortlessDoc_print__ {
     position: fixed;
     left: -10000px;
     top: 0;

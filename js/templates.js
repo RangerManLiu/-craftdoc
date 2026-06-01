@@ -1,9 +1,9 @@
-// CraftDoc v2 â€” Template Library (frontend metadata)
+// EffortlessDoc v2 â€?Template Library (frontend metadata)
 // The actual prompt strings live in api/generate.js (server-side, authoritative).
-// This file describes how the four-level picker (Category â†’ Document â†’ Template â†’ Content) works
+// This file describes how the four-level picker (Category â†?Document â†?Template â†?Content) works
 // and which CSS class is used to render the output.
 
-window.CRAFTDOC_TEMPLATES = {
+window.EffortlessDoc_TEMPLATES = {
 
   // ---------------- Category 1: Academic ----------------
   academic: {
@@ -145,10 +145,10 @@ window.CRAFTDOC_TEMPLATES = {
 };
 
 // Quick lookup: templateId -> { docType, css, label }
-window.CRAFTDOC_TEMPLATE_INDEX = (function () {
+window.EffortlessDoc_TEMPLATE_INDEX = (function () {
   const idx = {};
-  for (const catKey of Object.keys(window.CRAFTDOC_TEMPLATES)) {
-    const cat = window.CRAFTDOC_TEMPLATES[catKey];
+  for (const catKey of Object.keys(window.EffortlessDoc_TEMPLATES)) {
+    const cat = window.EffortlessDoc_TEMPLATES[catKey];
     for (const doc of cat.documents) {
       for (const tpl of doc.templates) {
         idx[tpl.id] = { docType: catKey, css: tpl.css, label: tpl.label, docLabel: doc.label };

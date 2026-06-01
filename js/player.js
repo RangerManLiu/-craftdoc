@@ -1,7 +1,7 @@
-// CraftDoc v2 ‚Äî Background Music Player
+// EffortlessDoc v2 ‚Ä?Background Music Player
 // Default state: PAUSED + MUTED (respects user bandwidth and autoplay policies).
 // Songs are loaded from Pixabay CDN (royalty-free).
-// ‚ö† Some Pixabay direct URLs may return 403 from certain edges ‚Äî see README for how to swap them
+// ‚ö?Some Pixabay direct URLs may return 403 from certain edges ‚Ä?see README for how to swap them
 //   for local files placed in /img or /audio (or any other CDN of your choice).
 
 (function () {
@@ -54,18 +54,18 @@
     controls.className = 'player-controls';
 
     const btnPrev = document.createElement('button');
-    btnPrev.innerHTML = '‚èÆ';
+    btnPrev.innerHTML = '‚è?;
     btnPrev.title = 'Previous';
     btnPrev.addEventListener('click', () => loadSong((current - 1 + PLAYLIST.length) % PLAYLIST.length));
 
     const btnPlay = document.createElement('button');
     btnPlay.id = 'player-play';
-    btnPlay.innerHTML = '‚ñ∂';
+    btnPlay.innerHTML = '‚ñ?;
     btnPlay.title = 'Play/Pause';
     btnPlay.addEventListener('click', togglePlayPause);
 
     const btnNext = document.createElement('button');
-    btnNext.innerHTML = '‚è≠';
+    btnNext.innerHTML = '‚è?;
     btnNext.title = 'Next';
     btnNext.addEventListener('click', () => loadSong((current + 1) % PLAYLIST.length));
 
@@ -144,7 +144,7 @@
 
   function updatePlayBtn() {
     const btn = document.getElementById('player-play');
-    if (btn) btn.innerHTML = playing ? '‚è∏' : '‚ñ∂';
+    if (btn) btn.innerHTML = playing ? '‚è? : '‚ñ?;
   }
 
   function updateMuteBtn() {

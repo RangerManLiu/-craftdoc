@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy ‚Äî CraftDoc</title>
-<meta name="description" content="CraftDoc privacy policy: what data we collect (very little), what we don't collect (almost everything), and your rights.">
+<title>Privacy Policy ‚Ä?EffortlessDoc</title>
+<meta name="description" content="EffortlessDoc privacy policy: what data we collect (very little), what we don't collect (almost everything), and your rights.">
 <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
 <link rel="stylesheet" href="../css/style.css">
 <style>
-    /* Legal page-specific overrides ‚Äî keeps the main brand chrome but renders body as a long-form doc.
+    /* Legal page-specific overrides ‚Ä?keeps the main brand chrome but renders body as a long-form doc.
        Kept identical to terms.html so the two legal pages look like a matched pair. */
     .legal-wrap {
         max-width: 820px;
@@ -93,18 +93,18 @@
 <body>
 
 <div class="legal-wrap">
-    <a href="../index.html" class="back-link">‚Üê Back to CraftDoc</a>
+    <a href="../index.html" class="back-link">‚Ü?Back to EffortlessDoc</a>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective date: 2026-05-27 ¬∑ Last updated: 2026-05-27</p>
+    <p class="updated">Effective date: 2026-05-27 ¬∑ Last updated: 2026-06-01</p>
 
     <div class="ok-callout">
-        <strong>30-second summary:</strong> CraftDoc does <strong>not</strong> require an account, does <strong>not</strong> store your input text after the AI returns its answer, does <strong>not</strong> use advertising cookies, and does <strong>not</strong> sell or share personal data. We collect anonymous usage counters (e.g. "the resume template was used 42 times today") with no link to who you are. Read on for the details.
+        <strong>30-second summary:</strong> EffortlessDoc does <strong>not</strong> require an account, does <strong>not</strong> store your input text after the AI returns its answer, does <strong>not</strong> use advertising cookies, and does <strong>not</strong> sell or share personal data. We collect anonymous usage counters (e.g. "the resume template was used 42 times today") with no link to who you are. Read on for the details.
     </div>
 
     <!-- ============================================================ -->
     <h2>1. Who this policy applies to</h2>
-    <p>This Privacy Policy applies to your use of <strong>CraftDoc</strong> (the "Service") at <a href="https://effortlessdoc.com">effortlessdoc.com</a>, including the document builder, the export tools, the contact form, and the internal stats page. It is written in plain English so you can actually read it.</p>
+    <p>This Privacy Policy applies to your use of <strong>EffortlessDoc</strong> (the "Service") at <a href="https://effortlessdoc.com">effortlessdoc.com</a>, including the document builder, the export tools, the contact form, and the internal stats page. It is written in plain English so you can actually read it.</p>
 
     <!-- ============================================================ -->
     <h2>2. Data we collect</h2>
@@ -112,7 +112,7 @@
     <h3>2.1 Document inputs you paste into the Builder</h3>
     <p>When you click <strong>Generate</strong> or <strong>Polish &amp; Correct</strong>, the text in the input box is sent over HTTPS to our Vercel Serverless Function (<code>/api/generate</code>), which immediately forwards it to <a href="https://platform.deepseek.com" target="_blank" rel="noopener">DeepSeek</a> (our AI provider) to produce a response.</p>
     <ul>
-        <li><strong>We do not store this text on our servers</strong> ‚Äî it lives in memory only for the few seconds it takes to round-trip the API call, then it is discarded.</li>
+        <li><strong>We do not store this text on our servers</strong> ‚Ä?it lives in memory only for the few seconds it takes to round-trip the API call, then it is discarded.</li>
         <li>DeepSeek may retain the request under their own retention policy. Review <a href="https://platform.deepseek.com" target="_blank" rel="noopener">DeepSeek's privacy policy</a> before pasting anything sensitive.</li>
         <li><strong>Do not paste passwords, government ID numbers, payment-card data, classified information, attorney‚Äìclient privileged content, or protected health information.</strong></li>
     </ul>
@@ -126,17 +126,17 @@
         <tbody>
             <tr>
                 <td>Event type</td>
-                <td><code>page_view</code>, <code>template_select</code>, <code>generate</code>, <code>copy_used</code>, <code>reset_choice</code>, <code>generate_error</code> ‚Ä¶</td>
+                <td><code>page_view</code>, <code>template_select</code>, <code>generate</code>, <code>copy_used</code>, <code>reset_choice</code>, <code>generate_error</code> ‚Ä?/td>
                 <td>Understand which features actually get used.</td>
             </tr>
             <tr>
                 <td>Template name</td>
-                <td><code>essay_argumentative</code>, <code>cover_letter_professional</code>, ‚Ä¶</td>
+                <td><code>essay_argumentative</code>, <code>cover_letter_professional</code>, ‚Ä?/td>
                 <td>See which templates are popular so we can improve them.</td>
             </tr>
             <tr>
                 <td>UV (unique visitor) estimate</td>
-                <td>A random UUID stored in your browser's <code>localStorage</code> under key <code>cd_vid</code> ‚Äî written into a Redis HyperLogLog, which only stores a probabilistic count, <strong>not the IDs themselves</strong>.</td>
+                <td>A random UUID stored in your browser's <code>localStorage</code> under key <code>cd_vid</code> ‚Ä?written into a Redis HyperLogLog, which only stores a probabilistic count, <strong>not the IDs themselves</strong>.</td>
                 <td>Estimate daily unique visitors without tracking individuals.</td>
             </tr>
             <tr>
@@ -149,12 +149,12 @@
     <p>None of these counters contain the text you typed, your name, your email, your IP, or any other content from your documents.</p>
 
     <h3>2.3 Browser-local preferences (LocalStorage)</h3>
-    <p>The Service writes the following keys to your browser's <code>localStorage</code> ‚Äî they <strong>never leave your device</strong>:</p>
+    <p>The Service writes the following keys to your browser's <code>localStorage</code> ‚Ä?they <strong>never leave your device</strong>:</p>
     <ul>
-        <li><code>cd_vid</code> ‚Äî a random UUID used for the anonymous UV count above.</li>
-        <li><code>cd_template_stats</code> ‚Äî your local usage counts, so the "Welcome back, continue with X?" prompt can show your last template.</li>
-        <li><code>cd_aidb_dismiss_until</code> ‚Äî a timestamp so the AI disclaimer banner stays dismissed for 7 days after you close it.</li>
-        <li><code>cd_admin_token</code> ‚Äî <em>only</em> set on <code>/stats.html</code> when the site operator logs in.</li>
+        <li><code>cd_vid</code> ‚Ä?a random UUID used for the anonymous UV count above.</li>
+        <li><code>cd_template_stats</code> ‚Ä?your local usage counts, so the "Welcome back, continue with X?" prompt can show your last template.</li>
+        <li><code>cd_aidb_dismiss_until</code> ‚Ä?a timestamp so the AI disclaimer banner stays dismissed for 7 days after you close it.</li>
+        <li><code>cd_admin_token</code> ‚Ä?<em>only</em> set on <code>/stats.html</code> when the site operator logs in.</li>
     </ul>
     <p>You can wipe all of these any time via your browser's "Clear site data" feature.</p>
 
@@ -162,19 +162,19 @@
     <p>Vercel (our host) automatically records standard HTTP access logs (timestamp, path, status code, IP, User-Agent) for every request, the same as any web server. These logs are accessible only to the operator, retained per Vercel's defaults, and used only for debugging and abuse prevention. See <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Vercel's privacy policy</a>.</p>
 
     <h3>2.5 The Contact form (only if you use it)</h3>
-    <p>If you submit the feedback form, your message ‚Äî and your name and (optional) email ‚Äî is sent to <a href="https://formspree.io" target="_blank" rel="noopener">Formspree</a>, which forwards it to the operator by email. We only see what you voluntarily type into that form.</p>
+    <p>If you submit the feedback form, your message ‚Ä?and your name and (optional) email ‚Ä?is sent to <a href="https://formspree.io" target="_blank" rel="noopener">Formspree</a>, which forwards it to the operator by email. We only see what you voluntarily type into that form.</p>
 
     <!-- ============================================================ -->
     <h2>3. Data we do <em>not</em> collect</h2>
     <div class="ok-callout">
         <ul style="margin:0;">
-            <li>‚ùå No user accounts, no usernames, no passwords.</li>
-            <li>‚ùå <strong>No persistent storage of your input or generated documents</strong> on our servers ‚Äî close the tab and it's gone.</li>
-            <li>‚ùå No email address required for the Builder (only optional in the Contact form so we can reply).</li>
-            <li>‚ùå No advertising or tracking cookies, no third-party trackers (no Google Analytics, no Facebook Pixel, no Hotjar, etc.).</li>
-            <li>‚ùå No fingerprinting (no canvas/audio/font fingerprinting).</li>
-            <li>‚ùå No selling, renting, or "sharing" of personal data with brokers or ad networks.</li>
-            <li>‚ùå No biometric, health, or financial data collection.</li>
+            <li>‚ù?No user accounts, no usernames, no passwords.</li>
+            <li>‚ù?<strong>No persistent storage of your input or generated documents</strong> on our servers ‚Ä?close the tab and it's gone.</li>
+            <li>‚ù?No email address required for the Builder (only optional in the Contact form so we can reply).</li>
+            <li>‚ù?No advertising or tracking cookies, no third-party trackers (no Google Analytics, no Facebook Pixel, no Hotjar, etc.).</li>
+            <li>‚ù?No fingerprinting (no canvas/audio/font fingerprinting).</li>
+            <li>‚ù?No selling, renting, or "sharing" of personal data with brokers or ad networks.</li>
+            <li>‚ù?No biometric, health, or financial data collection.</li>
         </ul>
     </div>
 
@@ -206,7 +206,7 @@
             </tr>
             <tr>
                 <td><strong>Formspree</strong></td>
-                <td>Delivers Contact-form messages to the operator by email ‚Äî <em>only</em> when you actively submit the form.</td>
+                <td>Delivers Contact-form messages to the operator by email ‚Ä?<em>only</em> when you actively submit the form.</td>
                 <td>Whatever you type into the form (name, optional email, message).</td>
                 <td><a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener">formspree.io/legal/privacy-policy</a></td>
             </tr>
@@ -227,14 +227,14 @@
 
     <!-- ============================================================ -->
     <h2>5. Your rights</h2>
-    <p>Because we don't store your input text or any account, there is usually nothing to "delete" ‚Äî closing the tab already accomplishes that. For everything else (the anonymous counters, server logs, Formspree submissions, browser <code>localStorage</code>) you can:</p>
+    <p>Because we don't store your input text or any account, there is usually nothing to "delete" ‚Ä?closing the tab already accomplishes that. For everything else (the anonymous counters, server logs, Formspree submissions, browser <code>localStorage</code>) you can:</p>
     <ul>
-        <li><strong>See what's on your device:</strong> open browser DevTools ‚Üí Application ‚Üí Local Storage to inspect every key we set.</li>
+        <li><strong>See what's on your device:</strong> open browser DevTools ‚Ü?Application ‚Ü?Local Storage to inspect every key we set.</li>
         <li><strong>Wipe local data:</strong> use your browser's "Clear site data for this site" feature, or open <code>localStorage.clear()</code> in DevTools. This resets your anonymous UV ID, the welcome-back prompt, and the dismissed-banner state.</li>
         <li><strong>Ask us to remove a Contact-form submission</strong> or query what we hold: submit a request via the <a href="../index.html#contact">Contact form</a>; we'll respond within 30 days.</li>
         <li><strong>Object to anonymous analytics:</strong> use any standard browser extension that blocks <code>/api/track</code>, or visit with JavaScript disabled. The Builder will still load, but the analytics ping will not be sent. (Note: blocking <code>/api/track</code> does <em>not</em> affect document generation; that uses a separate endpoint.)</li>
     </ul>
-    <p>Depending on your jurisdiction (e.g. GDPR in the EEA/UK, CCPA in California), you may have additional rights such as access, rectification, portability, restriction, and the right to lodge a complaint with a supervisory authority. We honour these ‚Äî contact us via the Contact form.</p>
+    <p>Depending on your jurisdiction (e.g. GDPR in the EEA/UK, CCPA in California), you may have additional rights such as access, rectification, portability, restriction, and the right to lodge a complaint with a supervisory authority. We honour these ‚Ä?contact us via the Contact form.</p>
 
     <!-- ============================================================ -->
     <h2>6. Children's privacy</h2>
@@ -246,7 +246,7 @@
 
     <!-- ============================================================ -->
     <h2>7. Security</h2>
-    <p>All traffic is served over HTTPS (HSTS preloaded). API endpoints set strict CSP, X-Frame-Options DENY, Permissions-Policy and Referrer-Policy headers. The stats dashboard is password-gated and not indexed by search engines. That said, no system is perfectly secure ‚Äî please do not paste sensitive data into the Builder.</p>
+    <p>All traffic is served over HTTPS (HSTS preloaded). API endpoints set strict CSP, X-Frame-Options DENY, Permissions-Policy and Referrer-Policy headers. The stats dashboard is password-gated and not indexed by search engines. That said, no system is perfectly secure ‚Ä?please do not paste sensitive data into the Builder.</p>
 
     <!-- ============================================================ -->
     <h2>8. International transfers</h2>
@@ -261,7 +261,7 @@
     <p>Privacy questions, deletion requests, or general data-protection enquiries: please use the <a href="https://effortlessdoc.com/#contact">Contact form</a> on the main site. We aim to reply within 30 days.</p>
 
     <p style="margin-top:40px;opacity:0.6;font-size:13px;text-align:center;">
-        ¬© 2025 CraftDoc ¬∑ effortlessdoc.com ¬∑ This document is provided for transparency and does not constitute legal advice.
+        ¬© 2025 EffortlessDoc ¬∑ effortlessdoc.com ¬∑ This document is provided for transparency and does not constitute legal advice.
     </p>
 </div>
 
