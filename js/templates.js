@@ -1,6 +1,6 @@
-// EffortlessDoc v2 â€?Template Library (frontend metadata)
+// EffortlessDoc v2 â€” Template Library (frontend metadata)
 // The actual prompt strings live in api/generate.js (server-side, authoritative).
-// This file describes how the four-level picker (Category â†?Document â†?Template â†?Content) works
+// This file describes how the four-level picker (Category â†’ Document â†’ Template â†’ Content) works
 // and which CSS class is used to render the output.
 
 window.EffortlessDoc_TEMPLATES = {

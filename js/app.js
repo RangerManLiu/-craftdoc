@@ -1,5 +1,5 @@
-// EffortlessDoc v2 â€?Main App Logic
-// Handles the four-level picker (Category â†?Document â†?Template â†?Content), AI calls (generate / polish / format),
+// EffortlessDoc v2 â€” Main App Logic
+// Handles the four-level picker (Category â†’ Document â†’ Template â†’ Content), AI calls (generate / polish / format),
 // and rendering the output into a styled, ATS-friendly card.
 
 (function () {
@@ -163,15 +163,15 @@
       state.lastOutput = data.content;
       renderOutput();
       showToast(
-        mode === 'generate' ? 'âœ?Document generated!' :
-        mode === 'polish'   ? 'âœ?Polished & corrected!' :
+        mode === 'generate' ? 'âœ¨ Document generated!' :
+        mode === 'polish'   ? 'âœ¨ Polished & corrected!' :
                               'ðŸ“ Reformatted!',
         'ok'
       );
       // smooth scroll to output
       setTimeout(() => $('#output-section').scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
     } catch (err) {
-      showToast('âš?' + err.message, 'err');
+      showToast('âš  ' + err.message, 'err');
       // Server-side error count (no PII / no error text)
       sendEvent({ event: 'generate_error', mode, template: state.template });
     } finally {
@@ -199,7 +199,7 @@
     if (!btn) return;
     if (on) {
       btn.dataset.label = btn.innerHTML;
-      btn.innerHTML = '<span class="spinner"></span> Workingâ€?;
+      btn.innerHTML = '<span class="spinner"></span> Workingâ€¦';
     } else if (btn.dataset.label) {
       btn.innerHTML = btn.dataset.label;
     }
@@ -223,7 +223,7 @@
     e.preventDefault();
     const form = e.target;
     const status = $('#contact-status');
-    status.textContent = 'Sendingâ€?;
+    status.textContent = 'Sendingâ€¦';
     status.className = 'contact-status';
     try {
       const data = Object.fromEntries(new FormData(form));
@@ -296,7 +296,7 @@
         <div class="reset-dialog" role="dialog" aria-modal="true" aria-labelledby="reset-dialog-title">
           <div class="reset-dialog-header">
             <h3 id="reset-dialog-title">ðŸ”„ Reset content</h3>
-            <button type="button" class="reset-dialog-close" aria-label="Close">âœ?/button>
+            <button type="button" class="reset-dialog-close" aria-label="Close">âœ•</button>
           </div>
           <p class="reset-dialog-hint">Choose what to clear:</p>
           <div class="reset-dialog-actions">
@@ -335,10 +335,10 @@
       if (e.target === overlay) closeDialog();
     });
 
-    // Close on the âœ?button
+    // Close on the âœ• button
     overlay.querySelector('.reset-dialog-close').addEventListener('click', closeDialog);
 
-    // Map dialog scopes â†?analytics choice names (per spec: all | text | template)
+    // Map dialog scopes â†’ analytics choice names (per spec: all | text | template)
     const SCOPE_TO_CHOICE = { all: 'all', input: 'text', output: 'template' };
 
     // Handle the three option buttons
@@ -378,7 +378,7 @@
         document.body.appendChild(ta);
         ta.select();
         try { document.execCommand('copy'); showToast('ðŸ“‹ Copied!', 'ok'); }
-        catch { showToast('âš?Copy failed â€?please select manually.', 'err'); }
+        catch { showToast('âš  Copy failed â€” please select manually.', 'err'); }
         document.body.removeChild(ta);
       }
     });
@@ -473,7 +473,7 @@
         const ok = navigator.sendBeacon(url, blob);
         if (ok) return;
       }
-      // Fallback â€?keepalive allows it to outlive a navigation
+      // Fallback â€” keepalive allows it to outlive a navigation
       fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -485,8 +485,8 @@
   }
 
   // ---- Template usage analytics ----
-  //   â€?Keeps writing to localStorage (used by setupLastTemplateResume "welcome back" prompt) â€?DO NOT REMOVE.
-  //   â€?Additionally fires a server-side event to /api/track for the dashboard.
+  //   â€¢ Keeps writing to localStorage (used by setupLastTemplateResume "welcome back" prompt) â€” DO NOT REMOVE.
+  //   â€¢ Additionally fires a server-side event to /api/track for the dashboard.
   function trackTemplateUse(template, mode) {
     try {
       const raw = localStorage.getItem('cd_template_stats') || '{}';
@@ -640,7 +640,7 @@
         const inside = e.target.closest('#output-card, #user-input');
         if (inside) {
           // Let the browser do native select-all within the focused field/card
-          // (no preventDefault) â€?but stop bubbling so Edge doesn't grab the whole page.
+          // (no preventDefault) â€” but stop bubbling so Edge doesn't grab the whole page.
           e.stopPropagation();
         }
       }
